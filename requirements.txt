@@ -1,0 +1,14 @@
+# Python dependencies for Bulk Email Sender
+# All packages are part of Python standard library, so no external packages needed
+
+# Built-in modules used:
+# - smtplib (SMTP email sending)
+# - ssl (SSL/TLS encryption)
+# - email.mime (MIME message creation)
+# - os (file operations)
+# - time (delays)
+# - sys (system operations)
+# - typing (type hints)
+# - logging (logging functionality)
+
+# No external packages required - this script uses only Python standard library
