@@ -13,7 +13,7 @@ A professional Python script for sending bulk emails using any SMTP server with 
 - 📊 **Detailed Logging** - Track email delivery status and results
 - 🛡️ **SSL/TLS Security** - Secure email transmission
 - 📁 **File-based Input** - Read emails from `emails.txt` and HTML from `letter.html`
-- ✍️ **Auto-signature** - Automatically adds "Nejib Ben Yahia" signature
+
 
 ## 📋 Requirements
 
